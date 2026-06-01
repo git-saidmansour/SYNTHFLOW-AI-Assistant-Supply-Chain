@@ -58,7 +58,3 @@ streamlit run main.py
 ### Nom de dépôt recommandé
 
 `github.com/ton-username/supplychain-ai-assistant`
-
-### Licence
-
-À adapter selon ton usage et les règles DU Sorbonne Data Analytics.
